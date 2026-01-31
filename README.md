@@ -4,7 +4,7 @@ Tomato Leaf Disease Detection
 This project detects tomato leaf diseases using:
 
 - A **CNN model (TensorFlow/Keras)** for image-based classification.
-- **Four classic ML models** (Random Forest, KNN, SVM, XGBoost) trained on **features extracted from the CNN**.
+- **Three classic ML models** (Random Forest, KNN, XGBoost) trained on **features extracted from the CNN**.
 - A **Streamlit UI** to:
   - Compare test accuracies of all models.
   - Upload a tomato leaf image and see predictions from each model.
@@ -45,7 +45,7 @@ This will:
 
 - Train the CNN on the tomato dataset.
 - Use the CNN as a feature extractor.
-- Train Random Forest, KNN, SVM and XGBoost on the extracted features.
+- Train Random Forest, KNN and XGBoost on the extracted features.
 - Save metrics under `results/` and models under `models/`.
 
 ## How to launch the UI

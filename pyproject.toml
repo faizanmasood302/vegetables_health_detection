@@ -1,0 +1,24 @@
+[project]
+name = "project"
+version = "0.1.0"
+description = "Tomato leaf disease detection using CNN + classic ML models with Streamlit UI"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "tensorflow",
+    "scikit-learn",
+    "xgboost",
+    "joblib",
+    "streamlit",
+    "pillow",
+]
+
+[project.optional-dependencies]
+dev = [
+    "black",
+    "isort",
+]
+

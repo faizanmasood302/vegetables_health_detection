@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Project specific - large files and generated content
+# Dataset (too large for git)
+New Plant Diseases Dataset(Augmented)/
+archive/
+data/features/
+*.npz
+
+# Trained models (too large for git)
+models/*.pkl
+models/*.h5
+models/*.hdf5
+
+# Results (can be regenerated)
+results/*.json
+assets/*.png
+
+# Lock files (optional - some prefer to commit these)
+# uv.lock
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
